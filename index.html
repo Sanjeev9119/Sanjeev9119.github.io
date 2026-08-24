@@ -4,13 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>UPSK Manihari | Official School Website</title>
+<title>UPSK Manihari | Middle School</title>
 
 <meta name="description"
-content="Official website of UPSK Manihari. School information, notices, events, gallery, academics, achievements and admissions.">
+content="UPSK Manihari Middle School. Information about academics, teachers, school activities, Scout activities, gallery, notices and admissions for Classes 6 to 8.">
 
 <meta name="keywords"
-content="UPSK Manihari, Manihari school, UPSK, school in Manihari, Uttar Pradesh school">
+content="UPSK Manihari, Manihari middle school, UPSK, Class 6, Class 7, Class 8, school in Manihari">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -255,10 +255,18 @@ header{
 
 .hero{
     min-height:650px;
+
+    /* First supplied school photograph */
     background:
-        linear-gradient(90deg,rgba(5,28,59,.95),rgba(8,55,105,.72),rgba(8,55,105,.25)),
-        url("https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=1800&q=85")
+        linear-gradient(
+            90deg,
+            rgba(5,28,59,.92),
+            rgba(8,55,105,.68),
+            rgba(8,55,105,.25)
+        ),
+        url("IMG_20200119_154016-1024.jpg")
         center/cover;
+
     display:flex;
     align-items:center;
     color:#fff;
@@ -640,13 +648,13 @@ header{
 
 .gallery-grid{
     display:grid;
-    grid-template-columns:repeat(4,1fr);
-    gap:15px;
+    grid-template-columns:repeat(3,1fr);
+    gap:18px;
 }
 
 .gallery-item{
     position:relative;
-    height:230px;
+    height:280px;
     border-radius:15px;
     overflow:hidden;
     background:#dce5ef;
@@ -664,9 +672,10 @@ header{
     left:0;
     right:0;
     bottom:0;
-    padding:40px 15px 15px;
+    padding:50px 15px 15px;
     color:#fff;
     background:linear-gradient(transparent,rgba(0,0,0,.8));
+    font-weight:600;
 }
 
 
@@ -757,8 +766,8 @@ header{
 
 .faculty-grid{
     display:grid;
-    grid-template-columns:repeat(4,1fr);
-    gap:20px;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
 }
 
 .faculty-card{
@@ -769,18 +778,22 @@ header{
     border:1px solid var(--border);
 }
 
-.faculty-card img{
-    height:270px;
+.faculty-photo{
+    height:300px;
     width:100%;
-    object-fit:cover;
+    background:linear-gradient(135deg,#eaf2ff,#d9e7f7);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:80px;
 }
 
 .faculty-info{
-    padding:20px;
+    padding:22px;
 }
 
 .faculty-info h3{
-    font-size:17px;
+    font-size:19px;
 }
 
 .faculty-info p{
@@ -817,7 +830,7 @@ header{
 .admission{
     background:
         linear-gradient(135deg,rgba(8,44,83,.96),rgba(9,91,184,.92)),
-        url("https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1600&q=80")
+        url("IMG_20200119_155734-1024.jpg")
         center/cover;
     color:#fff;
 }
@@ -1105,7 +1118,7 @@ footer a:hover{
     }
 
     .gallery-grid{
-        grid-template-columns:repeat(3,1fr);
+        grid-template-columns:repeat(2,1fr);
     }
 
     .faculty-grid{
@@ -1164,11 +1177,11 @@ footer a:hover{
     }
 
     .gallery-grid{
-        grid-template-columns:repeat(2,1fr);
+        grid-template-columns:1fr;
     }
 
     .faculty-grid{
-        grid-template-columns:1fr 1fr;
+        grid-template-columns:1fr;
     }
 
     .stats-grid{
@@ -1208,7 +1221,7 @@ footer a:hover{
     <div class="container topbar-inner">
 
         <div>
-            📢 Welcome to UPSK Manihari
+            📢 Welcome to UPSK Manihari Middle School
         </div>
 
         <div class="top-links">
@@ -1237,7 +1250,7 @@ footer a:hover{
 
         <div class="logo-text">
             <h3>UPSK Manihari</h3>
-            <span>Education • Character • Excellence</span>
+            <span>Middle School • Classes 6–8</span>
         </div>
 
     </a>
@@ -1255,7 +1268,8 @@ footer a:hover{
         <li><a href="#academics">Academics</a></li>
         <li><a href="#notices">Notices</a></li>
         <li><a href="#gallery">Gallery</a></li>
-        <li><a href="#events">Events</a></li>
+        <li><a href="#events">Activities</a></li>
+        <li><a href="#teachers">Teachers</a></li>
         <li><a href="#admission">Admissions</a></li>
         <li><a href="#contact">Contact</a></li>
 
@@ -1284,7 +1298,7 @@ footer a:hover{
     <div class="hero-content">
 
         <div class="hero-badge">
-            🏫 Welcome to Our School
+            🏫 Middle School • Classes 6 to 8
         </div>
 
         <h1>
@@ -1292,8 +1306,9 @@ footer a:hover{
         </h1>
 
         <p>
-            A place where young minds learn, grow,
-            discover their potential and build a bright future.
+            A middle school dedicated to learning,
+            discipline, character building, teamwork
+            and the overall development of students.
         </p>
 
         <div class="hero-buttons">
@@ -1326,13 +1341,13 @@ footer a:hover{
 
 <div class="quick-grid">
 
-    <a href="#admission" class="quick-card">
+    <a href="#academics" class="quick-card">
 
         <div class="quick-icon">🎓</div>
 
         <div>
-            <h4>Admissions</h4>
-            <p>Start your admission enquiry</p>
+            <h4>Classes 6–8</h4>
+            <p>Middle school education</p>
         </div>
 
     </a>
@@ -1356,19 +1371,19 @@ footer a:hover{
 
         <div>
             <h4>School Gallery</h4>
-            <p>Photos & videos</p>
+            <p>School life & activities</p>
         </div>
 
     </a>
 
 
-    <a href="#contact" class="quick-card">
+    <a href="#teachers" class="quick-card">
 
-        <div class="quick-icon">📞</div>
+        <div class="quick-icon">👨‍🏫</div>
 
         <div>
-            <h4>Contact Us</h4>
-            <p>Get in touch with school</p>
+            <h4>Our Teachers</h4>
+            <p>Meet the teaching team</p>
         </div>
 
     </a>
@@ -1394,13 +1409,13 @@ footer a:hover{
     <div class="about-image">
 
         <img
-        src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1000&q=85"
-        alt="School campus">
+        src="IMG_20200119_154016-1024.jpg"
+        alt="UPSK Manihari school students and teachers">
 
         <div class="experience">
 
-            <strong>UPSK</strong>
-            Manihari
+            <strong>Classes 6–8</strong>
+            Middle School
 
         </div>
 
@@ -1414,34 +1429,38 @@ footer a:hover{
         </div>
 
         <h2>
-            Inspiring Students To Learn & Lead
+            Learning, Discipline & Character Building
         </h2>
 
         <p>
-            UPSK Manihari is committed to providing
-            students with a positive, disciplined and
-            inspiring environment for learning.
+            UPSK Manihari is a middle school serving
+            students in Classes 6, 7 and 8. The school
+            provides an environment where students can
+            develop academically while also learning
+            discipline, responsibility and teamwork.
         </p>
 
         <p>
-            Our aim is to develop not only academic
-            knowledge but also confidence, creativity,
-            discipline, responsibility and good values.
+            School activities shown in the gallery include
+            student group activities, outdoor learning,
+            Scout activities and interaction between
+            students and teachers.
         </p>
 
 
         <ul class="check-list">
 
-            <li>Student-focused learning</li>
-            <li>Experienced and dedicated teachers</li>
-            <li>Academic and co-curricular activities</li>
-            <li>Safe and supportive environment</li>
+            <li>Middle school education for Classes 6–8</li>
+            <li>Dedicated teaching team</li>
+            <li>Scout and group activities</li>
+            <li>Teamwork and character development</li>
+            <li>Academic and co-curricular learning</li>
 
         </ul>
 
 
         <a href="#contact" class="btn btn-primary">
-            Know More About Us →
+            Find Our School →
         </a>
 
     </div>
@@ -1465,23 +1484,23 @@ footer a:hover{
 <div class="stats-grid">
 
     <div class="stat">
-        <strong>500+</strong>
-        <span>Students</span>
+        <strong>6–8</strong>
+        <span>Classes</span>
     </div>
 
     <div class="stat">
-        <strong>30+</strong>
-        <span>Teachers & Staff</span>
+        <strong>3</strong>
+        <span>Teachers Listed</span>
     </div>
 
     <div class="stat">
-        <strong>20+</strong>
-        <span>Years of Learning</span>
+        <strong>1</strong>
+        <span>Middle School</span>
     </div>
 
     <div class="stat">
-        <strong>100+</strong>
-        <span>Activities & Events</span>
+        <strong>📍</strong>
+        <span>Manihari Location</span>
     </div>
 
 </div>
@@ -1503,7 +1522,7 @@ footer a:hover{
 <div class="section-title">
 
     <span class="tag">
-        WHY CHOOSE US
+        SCHOOL LIFE
     </span>
 
     <h2>
@@ -1511,8 +1530,9 @@ footer a:hover{
     </h2>
 
     <p>
-        We focus on creating an environment where
-        students can learn with confidence and curiosity.
+        UPSK Manihari encourages students to develop
+        academic knowledge alongside discipline,
+        teamwork, confidence and responsibility.
     </p>
 
 </div>
@@ -1524,11 +1544,11 @@ footer a:hover{
 
         <div class="feature-icon">📚</div>
 
-        <h3>Quality Education</h3>
+        <h3>Middle School Education</h3>
 
         <p>
-            Strong academic foundations with
-            student-friendly teaching methods.
+            Focused learning for students in
+            Classes 6, 7 and 8.
         </p>
 
     </div>
@@ -1541,8 +1561,22 @@ footer a:hover{
         <h3>Dedicated Teachers</h3>
 
         <p>
-            Teachers who encourage students to
-            ask questions, explore and improve.
+            Teachers guide students in academic
+            learning and personal development.
+        </p>
+
+    </div>
+
+
+    <div class="feature-card">
+
+        <div class="feature-icon">⚜️</div>
+
+        <h3>Scout Activities</h3>
+
+        <p>
+            Student activities encourage discipline,
+            teamwork, leadership and service.
         </p>
 
     </div>
@@ -1552,11 +1586,11 @@ footer a:hover{
 
         <div class="feature-icon">🏃</div>
 
-        <h3>Sports & Activities</h3>
+        <h3>Outdoor Activities</h3>
 
         <p>
-            Opportunities for physical fitness,
-            teamwork and healthy competition.
+            Students participate in group and
+            outdoor activities that build confidence.
         </p>
 
     </div>
@@ -1564,27 +1598,13 @@ footer a:hover{
 
     <div class="feature-card">
 
-        <div class="feature-icon">🎨</div>
+        <div class="feature-icon">🤝</div>
 
-        <h3>Creative Learning</h3>
-
-        <p>
-            Art, culture, projects and activities
-            that encourage creativity.
-        </p>
-
-    </div>
-
-
-    <div class="feature-card">
-
-        <div class="feature-icon">💻</div>
-
-        <h3>Digital Learning</h3>
+        <h3>Teamwork</h3>
 
         <p>
-            Modern digital resources can support
-            classroom learning and exploration.
+            Group activities help students learn
+            cooperation, communication and responsibility.
         </p>
 
     </div>
@@ -1597,8 +1617,8 @@ footer a:hover{
         <h3>Character Building</h3>
 
         <p>
-            Developing discipline, kindness,
-            responsibility and confidence.
+            Discipline, responsibility, confidence
+            and good values are encouraged.
         </p>
 
     </div>
@@ -1656,13 +1676,16 @@ footer a:hover{
             <li class="notice-item">
 
                 <div class="notice-date">
-                    <strong>15</strong>
-                    <small>JUN</small>
+                    <strong>--</strong>
+                    <small>DATE</small>
                 </div>
 
                 <div>
-                    <h4>School Reopening Notice</h4>
-                    <small>Important information for students and parents.</small>
+                    <h4>School Notice</h4>
+                    <small>
+                        Official school announcements can be
+                        added here.
+                    </small>
                 </div>
 
             </li>
@@ -1671,13 +1694,15 @@ footer a:hover{
             <li class="notice-item">
 
                 <div class="notice-date">
-                    <strong>20</strong>
-                    <small>JUN</small>
+                    <strong>--</strong>
+                    <small>DATE</small>
                 </div>
 
                 <div>
-                    <h4>Parent Teacher Meeting</h4>
-                    <small>Parents are requested to attend the meeting.</small>
+                    <h4>Parent Teacher Information</h4>
+                    <small>
+                        Add meeting and parent information here.
+                    </small>
                 </div>
 
             </li>
@@ -1686,13 +1711,15 @@ footer a:hover{
             <li class="notice-item">
 
                 <div class="notice-date">
-                    <strong>05</strong>
-                    <small>JUL</small>
+                    <strong>--</strong>
+                    <small>DATE</small>
                 </div>
 
                 <div>
-                    <h4>Academic Activity Schedule</h4>
-                    <small>View the upcoming school activities.</small>
+                    <h4>Academic Activity</h4>
+                    <small>
+                        Add upcoming academic activities here.
+                    </small>
                 </div>
 
             </li>
@@ -1707,9 +1734,9 @@ footer a:hover{
 
         <div class="notice-header">
 
-            <h3>Downloads</h3>
+            <h3>School Information</h3>
 
-            <span>📥</span>
+            <span>ℹ️</span>
 
         </div>
 
@@ -1717,27 +1744,36 @@ footer a:hover{
         <ul class="notice-list">
 
             <li class="notice-item">
-                📄
+
+                📚
+
                 <div>
-                    <h4>School Admission Form</h4>
-                    <small>Download admission form</small>
+                    <h4>Middle School</h4>
+                    <small>Classes 6, 7 and 8</small>
                 </div>
+
             </li>
 
             <li class="notice-item">
-                📄
+
+                👨‍🏫
+
                 <div>
-                    <h4>School Calendar</h4>
-                    <small>Academic year calendar</small>
+                    <h4>Teaching Team</h4>
+                    <small>Three teachers listed on this website</small>
                 </div>
+
             </li>
 
             <li class="notice-item">
-                📄
+
+                ⚜️
+
                 <div>
-                    <h4>Important Guidelines</h4>
-                    <small>Information for parents and students</small>
+                    <h4>Scout Activities</h4>
+                    <small>Student group and outdoor activities</small>
                 </div>
+
             </li>
 
         </ul>
@@ -1767,12 +1803,12 @@ footer a:hover{
     </span>
 
     <h2>
-        Education For Every Stage
+        Middle School Education
     </h2>
 
     <p>
-        Replace the sample information below with the
-        actual classes and curriculum of UPSK Manihari.
+        UPSK Manihari provides middle school education
+        for Classes 6 through 8.
     </p>
 
 </div>
@@ -1782,13 +1818,13 @@ footer a:hover{
 
     <div class="academic-card">
 
-        <div class="number">01</div>
+        <div class="number">06</div>
 
-        <h3>Primary Education</h3>
+        <h3>Class 6</h3>
 
         <p>
-            Building strong foundations in language,
-            mathematics, science and general awareness.
+            Building strong academic foundations and
+            encouraging students to become confident learners.
         </p>
 
     </div>
@@ -1796,13 +1832,13 @@ footer a:hover{
 
     <div class="academic-card">
 
-        <div class="number">02</div>
+        <div class="number">07</div>
 
-        <h3>Middle School</h3>
+        <h3>Class 7</h3>
 
         <p>
-            Developing deeper understanding,
-            problem solving and independent learning.
+            Developing deeper understanding, independent
+            learning, teamwork and problem-solving skills.
         </p>
 
     </div>
@@ -1810,13 +1846,13 @@ footer a:hover{
 
     <div class="academic-card">
 
-        <div class="number">03</div>
+        <div class="number">08</div>
 
-        <h3>Co-Curricular Learning</h3>
+        <h3>Class 8</h3>
 
         <p>
-            Sports, cultural activities, art,
-            competitions and other student activities.
+            Preparing students for the next stage of
+            education through academic and co-curricular development.
         </p>
 
     </div>
@@ -1848,8 +1884,8 @@ footer a:hover{
     </h2>
 
     <p>
-        Upload and showcase school events, classrooms,
-        activities, celebrations and achievements.
+        Photographs from UPSK Manihari showing students,
+        teachers, Scout activities and school life.
     </p>
 
 </div>
@@ -1857,15 +1893,18 @@ footer a:hover{
 
 <div class="gallery-controls">
 
-    <button class="filter-btn active" onclick="filterGallery('all',this)">
+    <button class="filter-btn active"
+            onclick="filterGallery('all',this)">
         All
     </button>
 
-    <button class="filter-btn" onclick="filterGallery('photo',this)">
+    <button class="filter-btn"
+            onclick="filterGallery('photo',this)">
         Photos
     </button>
 
-    <button class="filter-btn" onclick="filterGallery('video',this)">
+    <button class="filter-btn"
+            onclick="filterGallery('video',this)">
         Videos
     </button>
 
@@ -1874,53 +1913,47 @@ footer a:hover{
 
 <div class="gallery-grid" id="galleryGrid">
 
+
+    <!-- PHOTO 1 -->
+
     <div class="gallery-item" data-type="photo">
 
         <img
-        src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=900&q=80"
-        alt="Students">
+        src="IMG_20200119_154016-1024.jpg"
+        alt="UPSK Manihari students and teachers">
 
         <div class="gallery-overlay">
-            Students & Learning
+            Students and Teachers
         </div>
 
     </div>
 
 
+    <!-- PHOTO 2 -->
+
     <div class="gallery-item" data-type="photo">
 
         <img
-        src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=80"
-        alt="Classroom">
+        src="IMG_20200119_155734-1024.jpg"
+        alt="UPSK Manihari Scout activity">
 
         <div class="gallery-overlay">
-            Classroom Activities
+            Scout & Group Activity
         </div>
 
     </div>
 
 
-    <div class="gallery-item" data-type="photo">
-
-        <img
-        src="https://images.unsplash.com/photo-1546410531-bb4caa6b424d?auto=format&fit=crop&w=900&q=80"
-        alt="School activity">
-
-        <div class="gallery-overlay">
-            School Activities
-        </div>
-
-    </div>
-
+    <!-- PHOTO 3 -->
 
     <div class="gallery-item" data-type="photo">
 
         <img
-        src="https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=900&q=80"
-        alt="Students">
+        src="IMG-20200620-WA0037.jpg"
+        alt="UPSK Manihari students with teachers">
 
         <div class="gallery-overlay">
-            Student Life
+            Students with Teachers
         </div>
 
     </div>
@@ -1935,8 +1968,8 @@ footer a:hover{
     <h3>📤 Add School Photos & Videos</h3>
 
     <p>
-        Select photos or videos from your computer.
-        They will appear in the gallery immediately.
+        Select additional photos or videos from your computer.
+        They will appear in the gallery immediately on this device.
     </p>
 
     <div class="upload-form">
@@ -1950,8 +1983,7 @@ footer a:hover{
 
         <button
             class="btn btn-gold"
-            onclick="uploadMedia()"
-        >
+            onclick="uploadMedia()">
             Upload Media
         </button>
 
@@ -1966,7 +1998,7 @@ footer a:hover{
 
 
 <!-- ======================================================
-     EVENTS
+     SCHOOL ACTIVITIES
 ====================================================== -->
 
 <section class="section" id="events">
@@ -1976,16 +2008,16 @@ footer a:hover{
 <div class="section-title">
 
     <span class="tag">
-        SCHOOL EVENTS
+        ACTIVITIES
     </span>
 
     <h2>
-        Upcoming Activities
+        Student Activities
     </h2>
 
     <p>
-        Keep students and parents informed about
-        upcoming school programmes.
+        Activities at the school provide opportunities
+        for students to learn teamwork, discipline and leadership.
     </p>
 
 </div>
@@ -1996,21 +2028,22 @@ footer a:hover{
     <article class="event-card">
 
         <img
-        src="https://images.unsplash.com/photo-1509099836639-18ba02c7f2d0?auto=format&fit=crop&w=900&q=80"
-        alt="Sports">
+        src="IMG_20200119_155734-1024.jpg"
+        alt="Scout activity">
 
         <div class="event-content">
 
             <div class="event-date">
-                JULY 2026
+                SCOUT ACTIVITY
             </div>
 
             <h3>
-                Annual Sports Activities
+                Scout & Teamwork
             </h3>
 
             <p>
-                Sports and physical activities for students.
+                Students participate in organised group
+                activities that encourage teamwork and discipline.
             </p>
 
         </div>
@@ -2021,21 +2054,22 @@ footer a:hover{
     <article class="event-card">
 
         <img
-        src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=900&q=80"
-        alt="Education">
+        src="IMG_20200119_154016-1024.jpg"
+        alt="School group activity">
 
         <div class="event-content">
 
             <div class="event-date">
-                AUGUST 2026
+                SCHOOL LIFE
             </div>
 
             <h3>
-                Educational Activities
+                Student Group Activities
             </h3>
 
             <p>
-                Interactive activities and learning programmes.
+                Students and teachers take part in
+                activities that build confidence and cooperation.
             </p>
 
         </div>
@@ -2046,21 +2080,22 @@ footer a:hover{
     <article class="event-card">
 
         <img
-        src="https://images.unsplash.com/photo-1503676382389-4809596d5290?auto=format&fit=crop&w=900&q=80"
-        alt="Students">
+        src="IMG-20200620-WA0037.jpg"
+        alt="Students and teachers">
 
         <div class="event-content">
 
             <div class="event-date">
-                AUGUST 2026
+                SCHOOL COMMUNITY
             </div>
 
             <h3>
-                Cultural Programme
+                Students & Teachers
             </h3>
 
             <p>
-                Celebrating creativity, culture and talent.
+                School life includes interaction between
+                students, teachers and activity leaders.
             </p>
 
         </div>
@@ -2079,7 +2114,7 @@ footer a:hover{
      FACULTY
 ====================================================== -->
 
-<section class="section faculty-section">
+<section class="section faculty-section" id="teachers">
 
 <div class="container">
 
@@ -2094,8 +2129,8 @@ footer a:hover{
     </h2>
 
     <p>
-        Replace these sample profiles with the actual
-        teachers and staff of UPSK Manihari.
+        The following teacher names were provided for
+        UPSK Manihari.
     </p>
 
 </div>
@@ -2103,17 +2138,20 @@ footer a:hover{
 
 <div class="faculty-grid">
 
+
     <div class="faculty-card">
 
-        <img
-        src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=700&q=80"
-        alt="Teacher">
+        <div class="faculty-photo">
+            👨‍🏫
+        </div>
 
         <div class="faculty-info">
 
-            <h3>Teacher Name</h3>
+            <h3>Santosh Kushwaha</h3>
 
-            <p>Senior Teacher</p>
+            <p>
+                Teacher
+            </p>
 
         </div>
 
@@ -2122,15 +2160,17 @@ footer a:hover{
 
     <div class="faculty-card">
 
-        <img
-        src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=700&q=80"
-        alt="Teacher">
+        <div class="faculty-photo">
+            👨‍🏫
+        </div>
 
         <div class="faculty-info">
 
-            <h3>Teacher Name</h3>
+            <h3>Ramlakhan Yadav</h3>
 
-            <p>Subject Teacher</p>
+            <p>
+                Teacher
+            </p>
 
         </div>
 
@@ -2139,32 +2179,17 @@ footer a:hover{
 
     <div class="faculty-card">
 
-        <img
-        src="https://images.unsplash.com/photo-1580894732444-8ecded7900cd?auto=format&fit=crop&w=700&q=80"
-        alt="Teacher">
-
-        <div class="faculty-info">
-
-            <h3>Teacher Name</h3>
-
-            <p>Subject Teacher</p>
-
+        <div class="faculty-photo">
+            👨‍🏫
         </div>
 
-    </div>
-
-
-    <div class="faculty-card">
-
-        <img
-        src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=700&q=80"
-        alt="Teacher">
-
         <div class="faculty-info">
 
-            <h3>Teacher Name</h3>
+            <h3>Manoj Prajapati</h3>
 
-            <p>Teacher</p>
+            <p>
+                Teacher
+            </p>
 
         </div>
 
@@ -2189,11 +2214,11 @@ footer a:hover{
 <div class="section-title">
 
     <span class="tag">
-        ACHIEVEMENTS
+        SCHOOL VALUES
     </span>
 
     <h2>
-        Celebrating Student Success
+        Developing Well-Rounded Students
     </h2>
 
 </div>
@@ -2203,13 +2228,13 @@ footer a:hover{
 
     <div class="achievement">
 
-        <div class="achievement-icon">🏆</div>
+        <div class="achievement-icon">📚</div>
 
-        <h3>Academic Excellence</h3>
+        <h3>Academic Learning</h3>
 
         <p>
-            Add your school's actual academic
-            achievements and results here.
+            Supporting students in developing knowledge,
+            understanding and independent learning skills.
         </p>
 
     </div>
@@ -2217,13 +2242,13 @@ footer a:hover{
 
     <div class="achievement">
 
-        <div class="achievement-icon">🥇</div>
+        <div class="achievement-icon">⚜️</div>
 
-        <h3>Sports Achievement</h3>
+        <h3>Scout & Leadership</h3>
 
         <p>
-            Showcase sports competitions and
-            student achievements.
+            Activities encourage discipline, teamwork,
+            responsibility and leadership.
         </p>
 
     </div>
@@ -2231,13 +2256,13 @@ footer a:hover{
 
     <div class="achievement">
 
-        <div class="achievement-icon">🎨</div>
+        <div class="achievement-icon">🤝</div>
 
-        <h3>Cultural Activities</h3>
+        <h3>Character Development</h3>
 
         <p>
-            Highlight art, cultural programmes,
-            competitions and celebrations.
+            Encouraging cooperation, confidence,
+            responsibility and respect for others.
         </p>
 
     </div>
@@ -2264,20 +2289,20 @@ footer a:hover{
     <div>
 
         <h2>
-            Begin Your Child's Journey With Us
+            Admission for Classes 6 to 8
         </h2>
 
         <p>
             Interested in admission to UPSK Manihari?
-            Submit an enquiry and the school can contact you.
+            Submit an enquiry for Class 6, Class 7 or Class 8.
         </p>
 
 
         <ul class="admission-list">
 
-            <li>Simple admission enquiry</li>
-            <li>Parent-friendly process</li>
-            <li>Information about classes</li>
+            <li>Class 6 admission enquiry</li>
+            <li>Class 7 admission enquiry</li>
+            <li>Class 8 admission enquiry</li>
             <li>School visit enquiry</li>
 
         </ul>
@@ -2326,13 +2351,10 @@ footer a:hover{
 
                 <select id="className" required>
 
-                    <option value="">Select Class</option>
+                    <option value="">
+                        Select Class
+                    </option>
 
-                    <option>Class 1</option>
-                    <option>Class 2</option>
-                    <option>Class 3</option>
-                    <option>Class 4</option>
-                    <option>Class 5</option>
                     <option>Class 6</option>
                     <option>Class 7</option>
                     <option>Class 8</option>
@@ -2393,16 +2415,16 @@ footer a:hover{
 <div class="section-title">
 
     <span class="tag">
-        CONTACT US
+        CONTACT & LOCATION
     </span>
 
     <h2>
-        We Are Here To Help
+        Find UPSK Manihari
     </h2>
 
     <p>
-        Replace the contact information below with
-        the official details of UPSK Manihari.
+        The map below uses the school coordinates
+        provided for this website.
     </p>
 
 </div>
@@ -2424,11 +2446,49 @@ footer a:hover{
 
             <div>
 
-                <strong>Address</strong>
+                <strong>School Location</strong>
 
                 <p>
-                    UPSK Manihari,<br>
-                    Manihari, Uttar Pradesh, India
+                    UPSK Manihari<br>
+                    Coordinates:<br>
+                    25°40'15.1"N 83°25'14.2"E
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="contact-item">
+
+            <div class="contact-icon">🏫</div>
+
+            <div>
+
+                <strong>School Type</strong>
+
+                <p>
+                    Middle School<br>
+                    Classes 6, 7 and 8
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="contact-item">
+
+            <div class="contact-icon">👨‍🏫</div>
+
+            <div>
+
+                <strong>Teachers</strong>
+
+                <p>
+                    Santosh Kushwaha<br>
+                    Ramlakhan Yadav<br>
+                    Manoj Prajapati
                 </p>
 
             </div>
@@ -2453,29 +2513,12 @@ footer a:hover{
         </div>
 
 
-        <div class="contact-item">
-
-            <div class="contact-icon">✉️</div>
-
-            <div>
-
-                <strong>Email</strong>
-
-                <p>
-                    school@example.com
-                </p>
-
-            </div>
-
-        </div>
-
-
         <a
-        href="https://www.google.com/maps/search/?api=1&query=Manihari+Uttar+Pradesh"
+        href="https://www.google.com/maps/search/?api=1&query=25.670861,83.420611"
         target="_blank"
         class="btn btn-primary">
 
-            📍 Open Location
+            📍 Open Exact Location
 
         </a>
 
@@ -2486,8 +2529,9 @@ footer a:hover{
     <div class="map">
 
         <iframe
-        src="https://www.google.com/maps?q=Manihari%20Uttar%20Pradesh&output=embed"
-        loading="lazy">
+        src="https://www.google.com/maps?q=25.670861,83.420611&output=embed"
+        loading="lazy"
+        allowfullscreen>
         </iframe>
 
     </div>
@@ -2526,7 +2570,7 @@ footer a:hover{
                 </h3>
 
                 <span style="color:#aab8ca">
-                    Education • Character • Excellence
+                    Middle School • Classes 6–8
                 </span>
 
             </div>
@@ -2535,8 +2579,8 @@ footer a:hover{
 
         <p style="margin-top:20px">
 
-            Building confident, responsible and
-            knowledgeable young minds.
+            Supporting academic learning,
+            discipline, teamwork and character development.
 
         </p>
 
@@ -2552,7 +2596,7 @@ footer a:hover{
             <li><a href="#about">About Us</a></li>
             <li><a href="#academics">Academics</a></li>
             <li><a href="#gallery">Gallery</a></li>
-            <li><a href="#events">Events</a></li>
+            <li><a href="#teachers">Teachers</a></li>
 
         </ul>
 
@@ -2566,9 +2610,9 @@ footer a:hover{
         <ul>
 
             <li><a href="#notices">Notices</a></li>
+            <li><a href="#events">Activities</a></li>
             <li><a href="#admission">Admissions</a></li>
-            <li><a href="#contact">Contact</a></li>
-            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#contact">Location</a></li>
 
         </ul>
 
@@ -2581,9 +2625,9 @@ footer a:hover{
 
         <ul>
 
-            <li>📍 Manihari, Uttar Pradesh</li>
+            <li>📍 25°40'15.1"N 83°25'14.2"E</li>
+            <li>📚 Classes 6–8</li>
             <li>📞 +91 XXXXX XXXXX</li>
-            <li>✉️ school@example.com</li>
 
         </ul>
 
@@ -2628,7 +2672,7 @@ footer a:hover{
     <input
     type="text"
     id="searchInput"
-    placeholder="Search notices, academics, gallery..."
+    placeholder="Search teachers, classes, gallery..."
     oninput="searchWebsite()">
 
     <div
@@ -2719,14 +2763,20 @@ const searchData = [
 
     {
         title:"About UPSK Manihari",
-        text:"School information, mission, education and values.",
+        text:"Middle school information, mission, values and school activities.",
         link:"#about"
     },
 
     {
-        title:"Academics",
-        text:"Classes, academic education and curriculum.",
+        title:"Classes 6 to 8",
+        text:"Academic information for Class 6, Class 7 and Class 8.",
         link:"#academics"
+    },
+
+    {
+        title:"Teachers",
+        text:"Santosh Kushwaha, Ramlakhan Yadav and Manoj Prajapati.",
+        link:"#teachers"
     },
 
     {
@@ -2737,25 +2787,25 @@ const searchData = [
 
     {
         title:"Photo and Video Gallery",
-        text:"School photographs and videos.",
+        text:"Photographs of students, teachers and Scout activities.",
         link:"#gallery"
     },
 
     {
-        title:"School Events",
-        text:"Upcoming programmes and activities.",
+        title:"School Activities",
+        text:"Scout, teamwork and student activities.",
         link:"#events"
     },
 
     {
         title:"Admissions",
-        text:"Admission enquiry and student admission.",
+        text:"Admission enquiry for Classes 6, 7 and 8.",
         link:"#admission"
     },
 
     {
-        title:"Contact",
-        text:"School address, phone and map.",
+        title:"Contact and Location",
+        text:"School location and exact coordinates.",
         link:"#contact"
     }
 
